@@ -1,0 +1,102 @@
+{
+  "advertisement_title": "Porsche 911: Where Dreams Are Driven",
+  "video_duration_seconds": 36.0,
+  "audio_elements": [
+    {
+      "id": "music_main_theme_01",
+      "type": "Music",
+      "description": "Uplifting and atmospheric electronic music with synthesized orchestral elements. Starts with ethereal pads, builds with rhythmic pulses and melodic lines evoking freedom. Becomes slightly more intense during the tunnel scene (12.8-18.8s), then swells again for scenic drives. Softens to a serene, reflective mood for the final scene, fading gently. Continuous throughout.",
+      "start_time": 0.0,
+      "end_time": 36.0,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_intro_whoosh_01",
+      "type": "SFX",
+      "description": "A brief, airy whoosh or light wind gust sound at the very beginning, possibly a cinematic transition effect accompanying the initial fast camera movement or establishing coastal ambiance.",
+      "start_time": 0.0,
+      "end_time": 0.5,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_porsche_driving_coastal_ext_01",
+      "type": "SFX",
+      "description": "Sound of the Porsche driving along a coastal road at medium speed. Includes smooth engine hum, tire noise on asphalt, and a sense of wind. Exterior perspective.",
+      "start_time": 0.0,
+      "end_time": 7.8,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_porsche_driving_interior_01",
+      "type": "SFX",
+      "description": "Sound of the Porsche driving, perceived from inside the car. Engine hum is slightly more muffled, mixed with general road noise. Driver is visible.",
+      "start_time": 7.8,
+      "end_time": 12.8,
+      "volume": "Medium-Low"
+    },
+    {
+      "id": "sfx_porsche_entering_tunnel_01",
+      "type": "SFX",
+      "description": "Sound of the Porsche entering a tunnel. Engine noise and tire sounds begin to reverberate, with increasing echo as it moves into the enclosed space.",
+      "start_time": 12.8,
+      "end_time": 14.8,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_porsche_driving_tunnel_reverb_01",
+      "type": "SFX",
+      "description": "Prominent sound of the Porsche driving through a dark tunnel. Strong reverberation and echo of the engine's sporty tone and tire noise on the road surface.",
+      "start_time": 14.8,
+      "end_time": 18.8,
+      "volume": "Medium-High"
+    },
+    {
+      "id": "sfx_porsche_driving_mountain_pov_01",
+      "type": "SFX",
+      "description": "Sound of the Porsche driving on a mountain road, from a dynamic point-of-view. Engine sound loses tunnel reverb, becoming clearer. Tire noise present.",
+      "start_time": 18.8,
+      "end_time": 20.8,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_porsche_driving_countryside_01",
+      "type": "SFX",
+      "description": "Sound of the Porsche navigating winding countryside roads during sunset. Engine revs are more dynamic with acceleration and turns. Tire noise on asphalt.",
+      "start_time": 20.8,
+      "end_time": 28.8,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_porsche_engine_arrival_lowrevs_01",
+      "type": "SFX",
+      "description": "Sound of the Porsche engine at low revs or idling as it arrives at its destination and slows to a stop, gradually fading.",
+      "start_time": 28.8,
+      "end_time": 30.5,
+      "volume": "Medium-Low"
+    },
+    {
+      "id": "sfx_porsche_door_open_01",
+      "type": "SFX",
+      "description": "A distinct click and slight mechanical whirring sound of the car door being opened as the woman prepares to exit.",
+      "start_time": 29.7,
+      "end_time": 30.3,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_ambient_evening_shimmer_01",
+      "type": "SFX",
+      "description": "Subtle, high-frequency shimmering texture, possibly representing faint evening cicadas or integrated atmospheric sound design, blending with the quiet music during the final serene scene.",
+      "start_time": 30.0,
+      "end_time": 36.0,
+      "volume": "Low"
+    },
+    {
+      "id": "vo_porsche_tagline_01",
+      "type": "VoiceOver",
+      "description": "Porsche 911. Porsche. Timeless. Here to be driven. Where dreams are driven.",
+      "start_time": 29.2,
+      "end_time": 35.4,
+      "volume": "Medium-High"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "advertisement_title": "Porsche 911: Where Dreams Are Driven",
+  "video_duration_seconds": 36.0,
+  "audio_elements": [
+    {
+      "id": "music_main_theme",
+      "type": "Music",
+      "description": "Uplifting and cinematic instrumental music track featuring strings, piano, and subtle electronic elements. The piece builds in intensity during driving sequences and becomes more atmospheric and reflective towards the end. Continuous throughout the video.",
+      "start_time": 0.0,
+      "end_time": 36.0,
+      "volume": "Medium-High"
+    },
+    {
+      "id": "sfx_car_driving_coastal_road",
+      "type": "SFX",
+      "description": "Sound of a Porsche 911 sports car driving at moderate to high speed along an open coastal road. Features a smooth engine hum, tire noise on asphalt, and light wind buffeting. Continuous during the initial scenic drive.",
+      "start_time": 0.0,
+      "end_time": 13.0,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_car_driving_tunnel",
+      "type": "SFX",
+      "description": "The Porsche 911's engine sound becomes more pronounced and reverberant as it drives through a tunnel. Tire whine on the road surface is also more distinct due to the enclosed space. Continuous through the tunnel sequence.",
+      "start_time": 13.0,
+      "end_time": 18.2,
+      "volume": "Medium-High"
+    },
+    {
+      "id": "sfx_car_driving_winding_road",
+      "type": "SFX",
+      "description": "Engine sounds of the Porsche 911, including revs and subtle gear shifts, as it navigates winding country roads. Intermittent, light tire scrub or squeal can be heard during sharper turns. Wind noise is present. Continuous during this dynamic driving segment.",
+      "start_time": 18.2,
+      "end_time": 28.0,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_car_engine_deceleration_stop",
+      "type": "SFX",
+      "description": "Sound of the sports car's engine decelerating smoothly as it comes to a stop. The engine note lowers in pitch and volume, transitioning from driving speed to a very quiet idle or near silence before the voiceover begins.",
+      "start_time": 28.0,
+      "end_time": 29.1,
+      "volume": "Medium-Low"
+    },
+    {
+      "id": "vo_narrator_tagline",
+      "type": "VoiceOver",
+      "description": "Porsche 911. Here to drive. Where dreams are driven.",
+      "start_time": 29.1,
+      "end_time": 34.5,
+      "volume": "Medium-High"
+    },
+    {
+      "id": "sfx_ambient_coastal_evening",
+      "type": "SFX",
+      "description": "Faint, low-level ambient sounds suggesting a quiet coastal evening setting. A gentle environmental hum, possibly distant subtle natural elements or serene air. Becomes perceptible when car engine sound is minimal, underlying the music and voiceover.",
+      "start_time": 29.1,
+      "end_time": 36.0,
+      "volume": "Low"
+    },
+    {
+      "id": "sfx_car_door_open",
+      "type": "SFX",
+      "description": "A clear, distinct mechanical sound of the car door unlatching and swinging open. Includes a slight click and the whoosh of the door moving.",
+      "start_time": 30.1,
+      "end_time": 30.7,
+      "volume": "Medium"
+    },
+    {
+      "id": "sfx_car_door_close",
+      "type": "SFX",
+      "description": "A solid, resonant thud sound of the car door being closed firmly. Includes the latch engaging. Occurs as the woman stands by the car.",
+      "start_time": 33.3,
+      "end_time": 33.9,
+      "volume": "Medium"
+    }
+  ]
+}
